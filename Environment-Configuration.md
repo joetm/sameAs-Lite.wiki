@@ -41,6 +41,8 @@ Then:
 
 ---
 
+## Set Permissions for the database
+
 **Ubuntu 14.04**
 
 Ensure that the Apache user, www-data, is able to read and write files in the directory which holds the database file. One way of doing this is to make www-data the owner of this directory e.g.:
