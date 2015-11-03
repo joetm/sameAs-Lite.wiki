@@ -81,105 +81,59 @@ Execute these SQL statements in SQLite. If necessary, replace /var/databases/sam
 
 ---
 
-## Expose a data store
+## Exposing data stores
 
-index.php specifies data stores. For each data store, there is both database management system information and user interface information. 
+The stores are configured in the config.ini.
+Multiple stores can be added. Each store must start with the store name in square brackets.
 
-Database management system information includes:
+Here are two sample configurations from the config.ini to get you started:
 
-* Connection URL e.g. 
-  - mysql:host=127.0.0.1;port=3306;charset=utf8
-  - sqlite:/var/databases/sameasdb.sq3
-* Data store name - used for tables e.g. webdemo
-* User e.g. testuser. Optional for databases that don't support users e.g. SQLite.
-* Password e.g. testpass. Optional for databases that don't support users e.g. SQLite.
-* Database name e.g. testdb. This may be empty for database management systems that only support a single database e.g. SQLite.
+===== SQLite Store
+        [teststore] ;the name of the datastore (used for tables)
+	type = "SQLiteStore"
+	location = "./db/sameaslite-store.db"
+	; The string to use in a WebApp URL for this store (alphanumeric characters)
+	slug = "test"
+	; The short name for the store
+	shortName = "Test Store"
+	; The long, unabbreviated name, will be set to 'shortName' if not defined
+	fullName  = "Test store used for SameAs Lite development"
+	; Store Description (optional)
+	description = "There is lots of great info in here about the things you can do. Learn about places, cheese and crips and how these all relate!"
+	; Contact information
+	contact[name] = "Joe Bloggs"
+	contact[email] = "Joe.Bloggs@acme.org"
+	contact[telephone] = "0123456789"
 
-User interface information:
+===== MySQL Store
 
-* Slug, or nickname e.g. VIAF. This must be unique within your sameAs Lite deployment.
-* ShortName e.g. => VIAF
-* FullName e.g. => Virtual International Authority File
-* Contact e.g. => Joe Bloggs
-* Email e.g. => Joe.Bloggs@acme.org
-
-### Expose a MySQL data store
-
-You can skip this step if using the sample MySQL data store.
-
-Edit index.php and add a new entry for your MySQL database e.g.:
-
-    $app->addDataset(
-        new \SameAsLite\Store(
-            'mysql:host=127.0.0.1;port=3306;charset=utf8',
-            'table1',
-            'testuser',
-            'testpass',
-            'testdb'
-        ),
-        array(
-            'slug'      => 'test',
-            'shortName' => 'Test Store',
-            'fullName'  => 'Test store used for SameAs Lite development',
-            'contact' => 'Joe Bloggs',
-            'email'   => 'Joe.Bloggs@acme.org'
-        )
-    );
+        [mysqlstore] ;the name of the datastore (used for tables)
+	type = "MySQLStore"
+	; mysql server details
+	mysql[host] = "127.0.0.1"
+	mysql[port] = 3306
+	mysql[charset] = "utf8"
+	mysql[db] = "testdb"
+	mysql[table] = "table1"
+	mysql[user] = "testuser"
+	mysql[pass] = "testpass"
+	; The string to use in a WebApp URL for this store (alphanumeric characters)
+	slug = "test"
+	; The short name for the store
+	shortName = "Test Store"
+	; The long, unabbreviated name, will be set to 'shortName' if not defined
+	fullName  = "Test store used for SameAs Lite development"
+	; Store Description (optional)
+	description = "There is lots of great info in here about the things you can do. Learn about places, cheese and crips and how these all relate!"
+	; Contact information
+	contact[name] = "Joe Bloggs"
+	contact[email] = "Joe.Bloggs@acme.org"
+	contact[telephone] = "0123456789"
 
 Update all the values to be consistent with your MySQL deployment.
 
 Make sure the slug is unique. There should be no other data stores in index.php with the same slug.
 
-### Expose an SQLite data store
-
-Edit index.php and add a new entry for your SQLite database e.g.:
-
-    $app->addDataset(
-        new \SameAsLite\Store(
-            'sqlite:/var/databases/sameasdb.sq3',
-            'table1'
-        ),
-        array(
-            'slug'      => 'testsqlite',
-            'shortName' => 'Test SQLite Store',
-            'fullName'  => 'Test SQLite store used for SameAs Lite development',
-            'contact' => 'Joe Bloggs',
-            'email'   => 'Joe.Bloggs@acme.org'
-        )
-    );
-
-Update all the values to be consistent with your SQLite deployment.
-
-The path specified in:
-
-    'sqlite:/var/databases/sameasdb.sq3',
-
-must be an absolute path to a directory. sameAs Lite will create the database file (e.g. sameasdb.sq3) if it does not already exist.
-
-Make sure the slug is unique. There should be no other data stores in index.php with the same slug.
-
-**Ubuntu 14.04**
-
-Ensure that the Apache user, www-data, is able to read and write files in the directory which holds the database file. One way of doing this is to make www-data the owner of this directory e.g.:
-
-    $ chown www-data:www-data /var/databases/
-
-**Scientific Linux 7 / Fedora 21**
-
-Ensure that the Apache user, apache, is able to read and write files in the directory which holds the database file. One way of doing this is to make apache the owner of this directory e.g.:
-
-    $ chown apache:apache /var/databases/
-
-Configure security settings to allow Apache services to read and write 
-files in this directory:
-
-    $ chcon -R -t httpd_user_rw_content_t /var/databases/
-    $ chcon -R -t httpd_user_rw_content_t /var/databases/sameasdb.sq3
-
-Check the configuration as follows:
-
-    $ ls -Z /var/databases
-    -rw-r--r--. apache apache unconfined_u:object_r:httpd_user_rw_content_t:s0 sameasdb.sq3
 ---
 
 ## Check a data store has been deployed
