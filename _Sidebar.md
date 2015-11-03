@@ -1,6 +1,6 @@
 1. Server Requirements
     1. [Overview](Requirements)
-    2. [Installation Instructions](Dependency-Installation)
+    2. [Deployer's Guide](Dependency-Installation)
 1. Installation
 1. Usage
     1. [Web Usage](Web-Usage)
