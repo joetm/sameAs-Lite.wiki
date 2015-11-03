@@ -3,8 +3,8 @@
     2. Installation Instructions
 1. Installation
 1. Usage
-    1. Web Usage
-    2. API
+    1. [Web Usage](wiki/Usage)
+    2. [API](wiki/API)
     3. Scripting
 1. Contributing to SameAs
 1. Legal Information
