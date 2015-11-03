@@ -1,4 +1,4 @@
-1. Server Requirements
+1. [Server Requirements](wiki/Requirements)
     1. Overview
     2. Installation Instructions
 1. Installation
