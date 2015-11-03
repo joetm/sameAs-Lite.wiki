@@ -2,6 +2,8 @@
     1. [Overview](Requirements)
     2. [Deployer's Guide](Dependency-Installation)
 1. Installation
+    1. [Configuring SameAs](Configuration)
+    2. [Adding Sample Data](Sample-Data)
 1. Usage
     1. [Web Usage](Web-Usage)
     2. [API](API)
