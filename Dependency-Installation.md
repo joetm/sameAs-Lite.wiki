@@ -1,6 +1,7 @@
 # sameAs Lite Deployer's Guide
 
-This page describes how to deploy sameAs Lite and configure it to expose linked data stores. You should be familiar with sameAs Lite [concepts](./Concepts.md).
+This page describes how to install the dependencies of sameAs Lite. You should be familiar with sameAs Lite [concepts](./Concepts.md).
+As the instructions are very detailed, experienced users may want to skip this part or skim through it.
 
 ---
 
@@ -14,10 +15,6 @@ The instructions have been written with reference to three 64-bit operating syst
 
 Other operating systems, or versions of these, may differ in how packages are installed, the versions of these packages available from package managers etc. Consult the relevant documentation for your operating system and the products concerned.
 
-These assume you have sudo access to install and configure access and that you have created a root shell using:
-
-    $ sudo su -
-
 ---
 
 ## Install Apache 2
@@ -30,7 +27,7 @@ These assume you have sudo access to install and configure access and that you h
 
 Install:
 
-    $ apt-get install apache2
+    $ sudo apt-get install apache2
     $ apache2 -v
     Server version: Apache/2.4.7 (Ubuntu)
     Server built:   Mar 10 2015 13:05:59
@@ -41,7 +38,7 @@ Visit http://127.0.0.1. You should see:
 
 Install apache-utils, for htpasswd and other tools:
 
-    $ apt-get install apache2-utils
+    $ sudo apt-get install apache2-utils
 
 ### Scientific Linux 7
 
@@ -53,9 +50,9 @@ Apache is already provided:
 
 Start Apache and configure it to start automatically when the system is rebooted:
 
-    $ systemctl restart httpd.service
-    $ systemctl status httpd.service
-    $ systemctl enable httpd.service
+    $ sudo systemctl restart httpd.service
+    $ sudo systemctl status httpd.service
+    $ sudo systemctl enable httpd.service
 
 ### Fedora 21
 
@@ -67,9 +64,9 @@ Apache is already provided:
 
 Start Apache and configure it to start automatically when the system is rebooted:
 
-    $ systemctl restart httpd.service
-    $ systemctl status httpd.service
-    $ systemctl enable httpd.service
+    $ sudo systemctl restart httpd.service
+    $ sudo systemctl status httpd.service
+    $ sudo systemctl enable httpd.service
 
 ---
 
@@ -81,7 +78,7 @@ Start Apache and configure it to start automatically when the system is rebooted
 
 Install:
 
-    $ apt-get install php5-common libapache2-mod-php5 php5-cli
+    $ sudo apt-get install php5-common libapache2-mod-php5 php5-cli
     $ php --version
     PHP 5.5.9-1ubuntu4.7 (cli) (built: Mar 16 2015 20:47:39) 
 
@@ -96,36 +93,9 @@ PHP is already provided:
 
 Install:
 
-    $ yum install php
+    $ sudo yum install php
     $ php --version
     PHP 5.6.7 (cli) (built: Mar 20 2015 06:12:07) 
-
-### Check that PHP has installed correctly
-
-Create /var/www/html/index.php:
-
-    <html>
-     <head>
-      <title>PHP Test</title>
-     </head>
-     <body>
-      <?php echo '<p>Hello World</p>'; ?> 
-     </body>
-    </html>
-
-Visit http://127.0.0.1/index.php. You should see:
-
-    Hello World
-
-Add, within `<body>`:
-
-    <?php phpinfo(); ?>
-
-Refresh browser. You should see
-
-    Hello World
-
-followed by lots of configuration information.
 
 ---
 
@@ -176,17 +146,17 @@ Then:
 
 Install:
 
-    $ apt-get install php5-xsl php5-curl
+    $ sudo apt-get install php5-xsl php5-curl
 
 ### Scientific Linux 7 / Fedora 21
 
 Install:
 
-    $ yum install php-xml php-mbstring php-pdo
+    $ sudo yum install php-xml php-mbstring php-pdo
 
 Restart Apache:
 
-    $ systemctl restart httpd.service
+    $ sudo systemctl restart httpd.service
 
 ---
 
@@ -218,7 +188,7 @@ curl is a command line tool and library for interacting over HTTP(S). It is used
 
 Install:
 
-    $ apt-get install curl
+    $ sudo apt-get install curl
     $ curl --version
     curl 7.35.0 (x86_64-pc-linux-gnu) libcurl/7.35.0 OpenSSL/1.0.1f zlib/1.2.8 libidn/1.28 librtmp/2.3
 
@@ -246,7 +216,7 @@ curl is already provided:
 
 Install:
 
-    $ apt-get install git
+    $ sudo apt-get install git
     $ git --version
     git version 1.9.1
 
@@ -268,7 +238,7 @@ Git is already provided:
 
 ## Get sameAs Lite source code
 
-sameAs Lite source code is hoted on [GitHub](https://github.com/seme4/sameas-lite).
+sameAs Lite source code is hosted on [GitHub](https://github.com/seme4/sameas-lite).
 
 Get source code:
 
