@@ -1,5 +1,3 @@
-# sameAs Lite Deployer's Guide
-
 This page describes how to install the dependencies of sameAs Lite. You should be familiar with sameAs Lite [concepts](./Concepts.md).
 As the instructions are very detailed, experienced users may want to skip this part or skim through it.
 
