@@ -3,7 +3,7 @@
     2. [Dependency Installation](Dependency-Installation)
 1. Installation & Configuration
     1. [Environment](Environment-Configuration)
-    2. [SameAs-Lite Stores](SameAs-Store-Configuration)
+    2. [SameAs-Lite](SameAs-Store-Configuration)
     2. [Adding Sample Data](Sample-Data)
 1. Usage
     1. [Web Usage](Web-Usage)
