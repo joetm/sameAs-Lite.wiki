@@ -41,7 +41,7 @@ Then:
 
 ---
 
-## Set Permissions for the database
+## Set Permissions for the SQLite database
 
 **Ubuntu 14.04**
 
