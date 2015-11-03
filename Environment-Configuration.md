@@ -38,3 +38,29 @@ Then:
 
 * Set the timezone as described above.
 * Check the timezonke is a valid timezone.
+
+---
+
+**Ubuntu 14.04**
+
+Ensure that the Apache user, www-data, is able to read and write files in the directory which holds the database file. One way of doing this is to make www-data the owner of this directory e.g.:
+
+    $ chown www-data:www-data /var/databases/
+
+**Scientific Linux 7 / Fedora 21**
+
+Ensure that the Apache user, apache, is able to read and write files in the directory which holds the database file. One way of doing this is to make apache the owner of this directory e.g.:
+
+    $ chown apache:apache /var/databases/
+
+Configure security settings to allow Apache services to read and write 
+files in this directory:
+
+    $ chcon -R -t httpd_user_rw_content_t /var/databases/
+    $ chcon -R -t httpd_user_rw_content_t /var/databases/sameasdb.sq3
+
+Check the configuration as follows:
+
+    $ ls -Z /var/databases
+    -rw-r--r--. apache apache unconfined_u:object_r:httpd_user_rw_content_t:s0 sameasdb.sq3
+---
