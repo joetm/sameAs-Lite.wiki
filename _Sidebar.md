@@ -11,7 +11,8 @@
 1. Usage
     1. [Web Usage](Web-Usage)
     2. [API](API)
-    3. Scripting
+    3. [REST API Examples](API Examples)
+    4. Scripting
 1. Contributing to SameAs
     1. [Setting up a development environment](Development-Environment)
     2. [Day-to-Day Development](Development)
