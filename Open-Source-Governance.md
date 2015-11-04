@@ -1,4 +1,4 @@
-# sameAs Lite Governance Model (draft)
+### sameAs Lite Governance Model (draft)
 
 ## 1. Overview
 
