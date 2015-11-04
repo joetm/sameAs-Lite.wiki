@@ -10,5 +10,6 @@
     2. [API](API)
     3. Scripting
 1. Contributing to SameAs
+    1. [Setting up a development environment](Development-Environment)
 1. Legal Information
 
