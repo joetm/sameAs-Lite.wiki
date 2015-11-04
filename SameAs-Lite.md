@@ -12,3 +12,5 @@ SameAs-Lite is the "light" version of the relationship service in Seme4's Linked
 | xxx | xxx | xxx |
 | xxx | xxx | xxx |
 | xxx | xxx | xxx |
+
+To find out more about the Seme4 platform, visit [http://www.seme4.com/](seme4.com).
