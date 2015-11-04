@@ -1,6 +1,6 @@
 ### Get in Touch
 
-Report issues on GitHub
+[Report issues](https://github.com/seme4/sameAs-Lite/issues) on GitHub
 
 E-mail contact@sameas.org with:
 
