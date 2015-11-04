@@ -17,6 +17,7 @@
     1. [Setting up a development environment](Development-Environment)
     2. [Day-to-Day Development](Development)
 1. [Open Source Governance](Open Source Governance)
+1. [Support](Support)
 1. [Getting In Touch](Contact)
 1. Legal Information
 
