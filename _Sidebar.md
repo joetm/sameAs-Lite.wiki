@@ -19,5 +19,5 @@
 1. [Open Source Governance](Open Source Governance)
 1. [Support](Support)
 1. [Getting In Touch](Contact)
-1. Legal Information
+1. [Legal Information](Legal Information)
 
