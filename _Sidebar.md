@@ -1,3 +1,4 @@
+1. [SameAs-Lite](SameAs-Lite)
 1. [Concepts](Concepts)
 1. Server Requirements
     1. [Overview](Requirements)
