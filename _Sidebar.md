@@ -14,5 +14,6 @@
     3. Scripting
 1. Contributing to SameAs
     1. [Setting up a development environment](Development-Environment)
+    2. [Day-to-Day Development](Development)
 1. Legal Information
 
