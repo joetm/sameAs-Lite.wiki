@@ -4,8 +4,8 @@ SameAs-Lite is the "light" version of the relationship service in Seme4's Linked
 |---|---|---|
 | **Type of relationships** | only SameAs | xxx |
 | Source Code | Open Source | Proprietary |
-| xxx | xxx | xxx |
-| xxx | xxx | xxx |
+| Type of data | Literals, URIs | URIs |
+| Supported Databases | MySQL, SQLite3 | xxx |
 | xxx | xxx | xxx |
 | xxx | xxx | xxx |
 | xxx | xxx | xxx |
