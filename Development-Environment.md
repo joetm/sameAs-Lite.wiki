@@ -1,6 +1,4 @@
-# sameAs Lite set up development environment
-
-How to setup a development enviroment for sameAs Lite.
+This page describes how to setup a development enviroment for sameAs Lite.
 
 You should be familiar with the [Deployer's Guide](./DeployersGuide.md) and havve installed the software listed in it.
 
