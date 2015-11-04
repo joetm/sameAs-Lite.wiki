@@ -7,6 +7,7 @@
     1. [Environment](Environment-Configuration)
     2. [SameAs-Lite](SameAs-Configuration)
     2. [Adding Sample Data](Sample-Data)
+1. [Data Stores](Data Stores)
 1. Usage
     1. [Web Usage](Web-Usage)
     2. [API](API)
