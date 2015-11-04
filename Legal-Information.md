@@ -1,7 +1,7 @@
 The SameAs-Lite Web Application is provided to you as open source under the MIT Public License.
 
 
-## MIT LICENSE
+### MIT LICENSE
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
@@ -22,6 +22,8 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+
+### Copyright
 
 * @package   SameAsLite
 * @author    Seme4 Ltd <sameAs@seme4.com>
