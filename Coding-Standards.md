@@ -1,7 +1,3 @@
----
-
-## Coding standards
-
 sameAs Lite source code must comply with the following coding standards:
 
 * PHP Framework Interop Group [Basic coding standard](http://www.php-fig.org/psr/psr-1/) (PSR1)
